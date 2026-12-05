@@ -1,0 +1,56 @@
+{
+  "method": "flat",
+  "documents": 5000,
+  "queries": 1000,
+  "docs_sha256": "254870cd52e0a6e9c11aa944c25356d7d103a5b16461bff9f07c60087472a41d",
+  "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+  "threads": 2,
+  "batch_size_document_encoding": 16,
+  "repeats": 3,
+  "warmup_queries": 20,
+  "top_k": 10,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_logical_visible": 9,
+  "system_ram_bytes": 10451423232,
+  "packages": {
+    "numpy": "2.3.5",
+    "psutil": "7.2.2",
+    "faiss-cpu": "1.11.0",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.51.3"
+  },
+  "data_read_s": 0.03961367799990967,
+  "model_load_s": 8.837028573999987,
+  "encoder": {
+    "name": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "max_tokens": 512,
+    "normalized": true
+  },
+  "metric": "inner product of L2-normalized embeddings (cosine)",
+  "corpus_encode_s": 118.15208604200006,
+  "index_build_s": 0.0028705359999321445,
+  "index_bytes": 7680045,
+  "ready_rss_bytes": 1299189760,
+  "build_peak_process_rss_kib": 1268112,
+  "results": [
+    {
+      "ef_search": null,
+      "path": ".",
+      "ndcg10": 0.9429836762199679,
+      "hit3": 0.957,
+      "prepare_ms_p50": 27.322845000014695,
+      "prepare_ms_p95": 36.63747600000988,
+      "search_ms_p50": 0.5867004999799974,
+      "search_ms_p95": 0.9341509999103437,
+      "retrieval_ms_p50": 27.971241499983535,
+      "retrieval_ms_p95": 37.422735999939505
+    }
+  ],
+  "truncation_sample": {
+    "n": 500,
+    "over_limit": 1
+  }
+}

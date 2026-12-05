@@ -1,0 +1,30 @@
+{
+  "question": "Số điện thoại tổng đài của AhaMove là gì?",
+  "retriever": "flat",
+  "historical_answer": "[1]",
+  "sources": [
+    {
+      "label": "[1]",
+      "doc_id": "93430",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "27132",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "13366",
+      "was_clipped": false
+    }
+  ],
+  "entity": "AhaMove",
+  "evidence": {
+    "status": "source_excerpt",
+    "label": "[1]",
+    "doc_id": "93430",
+    "excerpt": "Bạn hoặc các đối tác của AhaMove có thể liên hệ hotline 1900.5454.11 (phí 1000 đồng/ phút) và làm theo hướng dẫn để gặp được bộ phận chăm sóc đối tác của AhaMove.",
+    "was_clipped": false
+  }
+}

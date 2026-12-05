@@ -1,0 +1,27 @@
+{
+  "question": "Quy mô & diện tích chi tiết dự án như thế nào? Các loại diện tích dự án Artisan Park Thủ Dầu Một ?",
+  "retriever": "flat",
+  "historical_answer": "Dựa trên các thông tin bạn cung cấp, có thể hiểu rằng:\n\n- Dự án có diện tích lớn hơn 11 ha.\n- Các loại diện tích tại dự án gồm:\n  - Nhà phố: 5x20m, 6x20m\n  - Biệt thự song lập: 8x20m, 10x20m\n  - Biệt thự đơn lập: 12x20m\n\nTuy nhiên, không có thông tin chi tiết về diện tích cụ thể cho từng loại biệt thự hoặc diện tích biệt thự song lập. Để có thông tin chi tiết hơn, bạn cần liên hệ trực tiếp với chủ đầu tư hoặc đơn vị phát triển dự án.",
+  "sources": [
+    {
+      "label": "[1]",
+      "doc_id": "43991",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "11768",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "65337",
+      "was_clipped": false
+    }
+  ],
+  "entity": "Artisan Park",
+  "evidence": {
+    "status": "abstain",
+    "reason": "The supplied entity is missing from the displayed excerpts."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "question": "Quy mô & diện tích chi tiết dự án như thế nào? Các loại diện tích dự án Artisan Park Thủ Dầu Một ?",
+  "retriever": "bm25",
+  "retrieval_ms": 3.662310000436264,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "50201",
+      "score": 24.884899139404297,
+      "text": "Quy hoạch toàn dự án có tổng diện tích rộng tới 1000 ha. Quy mô dự án bao gồm các phân khu: Phoenix; River Park; The Grand Villas; The Valencia; The Stella; The Elite; The Suite.",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "11768",
+      "score": 24.84067153930664,
+      "text": "Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "50665",
+      "score": 22.619945526123047,
+      "text": "- Thông tin tổng quan dự án River Central Park: Tên dự án: Đất nền River Central Park Long an Loại hình sản phẩm: Đất nền Chủ đầu tư: Công ty TNHH Thương mại Dịch vụ Xây dựng Địa Ốc Tấn Phát Vị trí dự án: Mặt tiền đường Tỉnh lộ 835B, xã Phước Lý, huyện Cần Giuộc, tỉnh Long An Tổng diện tích quy hoạch: 98.910 m2 Quy mô: 500 đất nền Diện tích nền đất: 4×20, 5×20, 10×20… Pháp lý: Sổ hồng cấp riêng từng nền Pháp lý: Sở hữu lâu dài, Sổ hồng từng lô",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Quy hoạch toàn dự án có tổng diện tích rộng tới 1000 ha. Quy mô dự án bao gồm các phân khu: Phoenix; River Park; The Grand Villas; The Valencia; The Stella; The Elite; The Suite.\n\n[2] Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha\n\n[3] - Thông tin tổng quan dự án River Central Park: Tên dự án: Đất nền River Central Park Long an Loại hình sản phẩm: Đất nền Chủ đầu tư: Công ty TNHH Thương mại Dịch vụ Xây dựng Địa Ốc Tấn Phát Vị trí dự án: Mặt tiền đường Tỉnh lộ 835B, xã Phước Lý, huyện Cần Giuộc, tỉnh Long An Tổng diện tích quy hoạch: 98.910 m2 Quy mô: 500 đất nền Diện tích nền đất: 4×20, 5×20, 10×20… Pháp lý: Sổ hồng cấp riêng từng nền Pháp lý: Sở hữu lâu dài, Sổ hồng từng lô\n\nCâu hỏi: Quy mô & diện tích chi tiết dự án như thế nào? Các loại diện tích dự án Artisan Park Thủ Dầu Một ?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": "Dựa trên thông tin cung cấp, có thể phân tích như sau:\n\n1. Quy mô & diện tích chi tiết dự án:\n- Quy mô dự án: 1000 ha\n- Phân khu: Phoenix, River Park, The Grand Villas, The Valencia, The Stella, The Elite, The Suite\n\n2. Các loại diện tích dự án Artisan Park Thủ Dầu Một:\n- Không có thông tin cụ thể về loại diện tích Artisan Park Thủ Dầu Một.\n\nTuy nhiên, dựa trên thông tin tổng quan về dự án River Central Park, có thể giả định rằng loại diện tích Artisan Park Thủ Dầu Một có thể tương tự như các loại diện tích khác trong dự án này, với các kích thước như 4×20, 5×20, 10×20... để phù hợp với quy mô 98.910 m² quy hoạch.",
+  "generation_ms": 2786.28132599988,
+  "context_tokens_reported_by_ollama": 367,
+  "query_id": "4909",
+  "retrieved_documents": [
+    {
+      "label": "[1]",
+      "doc_id": "50201",
+      "score": 24.884899139404297,
+      "text": "Quy hoạch toàn dự án có tổng diện tích rộng tới 1000 ha. Quy mô dự án bao gồm các phân khu: Phoenix; River Park; The Grand Villas; The Valencia; The Stella; The Elite; The Suite."
+    },
+    {
+      "label": "[2]",
+      "doc_id": "11768",
+      "score": 24.84067153930664,
+      "text": "Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha"
+    },
+    {
+      "label": "[3]",
+      "doc_id": "50665",
+      "score": 22.619945526123047,
+      "text": "- Thông tin tổng quan dự án River Central Park: Tên dự án: Đất nền River Central Park Long an Loại hình sản phẩm: Đất nền Chủ đầu tư: Công ty TNHH Thương mại Dịch vụ Xây dựng Địa Ốc Tấn Phát Vị trí dự án: Mặt tiền đường Tỉnh lộ 835B, xã Phước Lý, huyện Cần Giuộc, tỉnh Long An Tổng diện tích quy hoạch: 98.910 m2 Quy mô: 500 đất nền Diện tích nền đất: 4×20, 5×20, 10×20… Pháp lý: Sổ hồng cấp riêng từng nền Pháp lý: Sở hữu lâu dài, Sổ hồng từng lô"
+    }
+  ]
+}

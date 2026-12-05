@@ -1,0 +1,41 @@
+{
+  "question": "Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?",
+  "retriever": "hnsw",
+  "retrieval_ms": 950.3073569999856,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "8133",
+      "score": 0.9065977334976196,
+      "text": "Trường hợp đứng tên trên sổ đỏ 1 mình chỉ áp dụng với trường hợp đồng sở hữu là vợ chồng và có thỏa thuận một bên đứng tên trên sổ đỏ. Các trường hợp khác vấn sẽ ghi tên đồng sở hữu",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "71982",
+      "score": 0.9038631319999695,
+      "text": "Cấp đổi Sổ đỏ được thực hiện khi thuộc một trong bốn trường hợp sau: – Có nhu cầu đổi Sổ đỏ được cấp trước ngày 10/12/2009 sang Sổ đỏ mới (mẫu mới đang áp dụng); – Sổ đỏ đã cấp bị ố, nhòe, rách, hư hỏng; – Do thực hiện dồn điền, đổi thửa, đo đạc xác định lại diện tích, kích thước thửa đất; – Quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất là tài sản chung của vợ và chồng mà trong Sổ đỏ chỉ ghi họ, tên vợ hoặc chồng, nay có yêu cầu cấp đổi để ghi họ, tên của cả vợ và chồng. – Khi Sổ đỏ có sai sót thông tin trong trường hợp: + Có sai sót thông tin về tên gọi, giấy tờ pháp nhân hoặc nhân",
+      "was_clipped": true
+    },
+    {
+      "label": "[3]",
+      "doc_id": "87558",
+      "score": 0.9023360013961792,
+      "text": "Xin chào các luật sư tôi cần tư vấn trường hợp của mình. Vợ chồng mình ở trên đất bố mẹ. Bố chồng mất rồi còn mẹ chồng. Vừa rùi mẹ chồng mình làm thủ tục chuyển quyền thừa kế mảnh đất sang cho chồng mình. Thì trong sổ đỏ trích ô vuông ghi tên chồng mình. Vậy mình là vợ có quyền sử dụng đất ko. Nếu không thì mình cần làm thủ tục gì để 2 vợ chồng đều đứng tên mảnh đất đó. Xin cảm ơn luật sư.",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Trường hợp đứng tên trên sổ đỏ 1 mình chỉ áp dụng với trường hợp đồng sở hữu là vợ chồng và có thỏa thuận một bên đứng tên trên sổ đỏ. Các trường hợp khác vấn sẽ ghi tên đồng sở hữu\n\n[2] Cấp đổi Sổ đỏ được thực hiện khi thuộc một trong bốn trường hợp sau: – Có nhu cầu đổi Sổ đỏ được cấp trước ngày 10/12/2009 sang Sổ đỏ mới (mẫu mới đang áp dụng); – Sổ đỏ đã cấp bị ố, nhòe, rách, hư hỏng; – Do thực hiện dồn điền, đổi thửa, đo đạc xác định lại diện tích, kích thước thửa đất; – Quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất là tài sản chung của vợ và chồng mà trong Sổ đỏ chỉ ghi họ, tên vợ hoặc chồng, nay có yêu cầu cấp đổi để ghi họ, tên của cả vợ và chồng. – Khi Sổ đỏ có sai sót thông tin trong trường hợp: + Có sai sót thông tin về tên gọi, giấy tờ pháp nhân hoặc nhân\n\n[3] Xin chào các luật sư tôi cần tư vấn trường hợp của mình. Vợ chồng mình ở trên đất bố mẹ. Bố chồng mất rồi còn mẹ chồng. Vừa rùi mẹ chồng mình làm thủ tục chuyển quyền thừa kế mảnh đất sang cho chồng mình. Thì trong sổ đỏ trích ô vuông ghi tên chồng mình. Vậy mình là vợ có quyền sử dụng đất ko. Nếu không thì mình cần làm thủ tục gì để 2 vợ chồng đều đứng tên mảnh đất đó. Xin cảm ơn luật sư.\n\nCâu hỏi: Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": null,
+  "ef_search": 384
+}

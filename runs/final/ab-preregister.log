@@ -1,0 +1,14 @@
+2026-11-21T21:29:06.611737+07:00
+Chốt trước khi chuẩn bị hoặc chấm tập test. Nguồn quyết định: pilot train ở kho 1.000.
+E5 mã hóa 1.000 văn bản trong 28.861 s, tức 34.65 văn bản/s.
+RAM đỉnh tiến trình: Flat 1071.4 MiB, BM25 61.7 MiB.
+Dùng ba kho lồng nhau để đo thay đổi qua một bậc độ lớn, theo dõi RAM từ kho nhỏ nhất.
+Chọn 5.000, 15.000, 50.000 để giữ thời gian encode trong ngân sách hợp lý.
+Ngoại suy mã hóa E5 tại 5000 văn bản: 2.41 phút.
+Ngoại suy mã hóa E5 tại 15000 văn bản: 7.22 phút.
+Ngoại suy mã hóa E5 tại 50000 văn bản: 24.05 phút.
+Ngoại suy mã hóa E5 tại 123972 văn bản: 59.63 phút.
+Ngoại suy thời gian theo tốc độ pilot; chưa suy được RAM đỉnh ở các kho lớn.
+Thiết kế: 1.000 câu test dùng chung, seed 42, 2 luồng, batch 16, warmup 20, 3 lượt đo.
+A: nDCG@10 và Hit@3 trên kho 50.000; B: chi phí trên cả ba mức.
+Nếu chạy thêm HNSW: cùng vector Flat, efSearch 16, 64, 128 theo README.

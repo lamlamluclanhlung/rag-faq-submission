@@ -1,0 +1,11 @@
+faiss-cpu==1.11.0
+huggingface_hub==0.36.2
+matplotlib==3.10.8
+numpy==2.3.5
+psutil==7.2.2
+safetensors==0.8.0
+scipy==1.17.0
+sentence-transformers==3.4.1
+tokenizers==0.21.4
+torch==2.7.1+cpu
+transformers==4.51.3

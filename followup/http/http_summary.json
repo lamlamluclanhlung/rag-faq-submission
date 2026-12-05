@@ -1,0 +1,45 @@
+{
+  "method": "BM25S Lucene with the full-corpus saved index",
+  "scope": "One process, closed-loop load and loopback HTTP, 20 warm-ups. Request latency includes tokenization, ranking, document ID mapping, and HTTP serialization; excludes generation.",
+  "docs_sha256": "f14b92316677fe13779bb0213356db329697c52aeb4ccc7774d68aba52e1d3ea",
+  "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+  "rankings_sha256": "67957c4a87d2cf3f7b13d8a19802e5f585c09a22517a3ca086295fbbab4f9f78",
+  "result_schema": {
+    "doc_id": "WebFAQ document identifier",
+    "score": "BM25 score"
+  },
+  "python": "3.12.16",
+  "bm25s": "0.2.14",
+  "runs": [
+    {
+      "clients": 1,
+      "requests": 1000,
+      "elapsed_s": 1.8748124399999142,
+      "p50": 1.2679865000109203,
+      "p95": 7.0804670001507475,
+      "rps": 533.3866890706389,
+      "errors": 0,
+      "ranking_mismatches": 0
+    },
+    {
+      "clients": 4,
+      "requests": 1000,
+      "elapsed_s": 1.7737982410001223,
+      "p50": 6.326682500116476,
+      "p95": 13.588799999979528,
+      "rps": 563.7619752267705,
+      "errors": 0,
+      "ranking_mismatches": 0
+    },
+    {
+      "clients": 8,
+      "requests": 1000,
+      "elapsed_s": 1.8677281100001437,
+      "p50": 12.234863499998028,
+      "p95": 24.103346000174497,
+      "rps": 535.4098354283071,
+      "errors": 0,
+      "ranking_mismatches": 0
+    }
+  ]
+}

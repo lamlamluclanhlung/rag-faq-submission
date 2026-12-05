@@ -1,0 +1,27 @@
+{
+  "question": "Số điện thoại tổng đài của AhaMove là gì?",
+  "retriever": "bm25",
+  "historical_answer": "[1]",
+  "sources": [
+    {
+      "label": "[1]",
+      "doc_id": "30234",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "96181",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "43084",
+      "was_clipped": false
+    }
+  ],
+  "entity": "AhaMove",
+  "evidence": {
+    "status": "abstain",
+    "reason": "The supplied entity is missing from the displayed excerpts."
+  }
+}

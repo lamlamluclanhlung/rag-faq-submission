@@ -1,0 +1,84 @@
+{
+  "method": "hnsw",
+  "documents": 50000,
+  "queries": 1000,
+  "docs_sha256": "527a78c763da6d0900d4b790b5e73f9787abca30288115c95f7e7ecb6d01a02d",
+  "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+  "threads": 2,
+  "batch_size_document_encoding": 16,
+  "repeats": 3,
+  "warmup_queries": 20,
+  "top_k": 10,
+  "python": "3.12.3",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_logical_visible": 12,
+  "system_ram_bytes": 8201015296,
+  "packages": {
+    "numpy": "2.5.5",
+    "bm25s": "0.2.14",
+    "faiss-cpu": "1.11.0",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.51.3"
+  },
+  "data_read_s": 0.17590575400026864,
+  "model_load_s": 4.109521709000546,
+  "encoder": {
+    "name": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "max_tokens": 512,
+    "normalized": true
+  },
+  "metric": "inner product of L2-normalized embeddings (cosine)",
+  "vector_load_s": 0.0398773959996106,
+  "hnsw": {
+    "m": 16,
+    "ef_construction": 80
+  },
+  "index_build_s": 6.80291901199962,
+  "index_bytes": 84015290,
+  "ready_rss_bytes": 872996864,
+  "build_peak_process_rss_kib": 927860,
+  "results": [
+    {
+      "ef_search": 16,
+      "path": "ef16",
+      "ndcg10": 0.6914261510892992,
+      "hit3": 0.715,
+      "prepare_ms_p50": 17.840097500538832,
+      "prepare_ms_p95": 25.3698649994476,
+      "search_ms_p50": 0.17370399973515305,
+      "search_ms_p95": 0.265106999904674,
+      "retrieval_ms_p50": 18.027954999979556,
+      "retrieval_ms_p95": 25.546839000526234
+    },
+    {
+      "ef_search": 64,
+      "path": "ef64",
+      "ndcg10": 0.8020084734179151,
+      "hit3": 0.828,
+      "prepare_ms_p50": 18.218893500488775,
+      "prepare_ms_p95": 27.83786100008001,
+      "search_ms_p50": 0.3558149996933935,
+      "search_ms_p95": 0.5328710003595916,
+      "retrieval_ms_p50": 18.57731349991809,
+      "retrieval_ms_p95": 28.267061000406102
+    },
+    {
+      "ef_search": 128,
+      "path": "ef128",
+      "ndcg10": 0.828584507885156,
+      "hit3": 0.854,
+      "prepare_ms_p50": 20.312184000431444,
+      "prepare_ms_p95": 33.156862999931036,
+      "search_ms_p50": 0.6001864994686912,
+      "search_ms_p95": 0.9905219994834624,
+      "retrieval_ms_p50": 20.960551500593283,
+      "retrieval_ms_p95": 33.907120000549185
+    }
+  ],
+  "truncation_sample": {
+    "n": 500,
+    "over_limit": 0
+  }
+}

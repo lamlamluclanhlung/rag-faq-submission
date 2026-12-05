@@ -1,0 +1,63 @@
+{
+  "question": "Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?",
+  "retriever": "flat",
+  "retrieval_ms": 303.2449060010549,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "8133",
+      "score": 0.9065977334976196,
+      "text": "Trường hợp đứng tên trên sổ đỏ 1 mình chỉ áp dụng với trường hợp đồng sở hữu là vợ chồng và có thỏa thuận một bên đứng tên trên sổ đỏ. Các trường hợp khác vấn sẽ ghi tên đồng sở hữu",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "87558",
+      "score": 0.9023360013961792,
+      "text": "Xin chào các luật sư tôi cần tư vấn trường hợp của mình. Vợ chồng mình ở trên đất bố mẹ. Bố chồng mất rồi còn mẹ chồng. Vừa rùi mẹ chồng mình làm thủ tục chuyển quyền thừa kế mảnh đất sang cho chồng mình. Thì trong sổ đỏ trích ô vuông ghi tên chồng mình. Vậy mình là vợ có quyền sử dụng đất ko. Nếu không thì mình cần làm thủ tục gì để 2 vợ chồng đều đứng tên mảnh đất đó. Xin cảm ơn luật sư.",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "105153",
+      "score": 0.9016002416610718,
+      "text": "Hiện tại, pháp luật cho phép người đại diện đứng tên trên sổ đỏ (vẫn ghi tên các đồng sở hữu) mà chưa cho phép đứng tên hộ trên sổ đỏ",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Trường hợp đứng tên trên sổ đỏ 1 mình chỉ áp dụng với trường hợp đồng sở hữu là vợ chồng và có thỏa thuận một bên đứng tên trên sổ đỏ. Các trường hợp khác vấn sẽ ghi tên đồng sở hữu\n\n[2] Xin chào các luật sư tôi cần tư vấn trường hợp của mình. Vợ chồng mình ở trên đất bố mẹ. Bố chồng mất rồi còn mẹ chồng. Vừa rùi mẹ chồng mình làm thủ tục chuyển quyền thừa kế mảnh đất sang cho chồng mình. Thì trong sổ đỏ trích ô vuông ghi tên chồng mình. Vậy mình là vợ có quyền sử dụng đất ko. Nếu không thì mình cần làm thủ tục gì để 2 vợ chồng đều đứng tên mảnh đất đó. Xin cảm ơn luật sư.\n\n[3] Hiện tại, pháp luật cho phép người đại diện đứng tên trên sổ đỏ (vẫn ghi tên các đồng sở hữu) mà chưa cho phép đứng tên hộ trên sổ đỏ\n\nCâu hỏi: Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": "[1]",
+  "generation_ms": 941.1772249986825,
+  "context_tokens_reported_by_ollama": 323,
+  "query_id": "52189",
+  "retrieved_documents": [
+    {
+      "label": "[1]",
+      "doc_id": "8133",
+      "score": 0.9065977334976196,
+      "text": "Trường hợp đứng tên trên sổ đỏ 1 mình chỉ áp dụng với trường hợp đồng sở hữu là vợ chồng và có thỏa thuận một bên đứng tên trên sổ đỏ. Các trường hợp khác vấn sẽ ghi tên đồng sở hữu"
+    },
+    {
+      "label": "[2]",
+      "doc_id": "87558",
+      "score": 0.9023360013961792,
+      "text": "Xin chào các luật sư tôi cần tư vấn trường hợp của mình. Vợ chồng mình ở trên đất bố mẹ. Bố chồng mất rồi còn mẹ chồng. Vừa rùi mẹ chồng mình làm thủ tục chuyển quyền thừa kế mảnh đất sang cho chồng mình. Thì trong sổ đỏ trích ô vuông ghi tên chồng mình. Vậy mình là vợ có quyền sử dụng đất ko. Nếu không thì mình cần làm thủ tục gì để 2 vợ chồng đều đứng tên mảnh đất đó. Xin cảm ơn luật sư."
+    },
+    {
+      "label": "[3]",
+      "doc_id": "105153",
+      "score": 0.9016002416610718,
+      "text": "Hiện tại, pháp luật cho phép người đại diện đứng tên trên sổ đỏ (vẫn ghi tên các đồng sở hữu) mà chưa cho phép đứng tên hộ trên sổ đỏ"
+    }
+  ]
+}

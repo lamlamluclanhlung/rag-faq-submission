@@ -1,0 +1,70 @@
+WebFAQ Final Report — Reproducibility Package
+============================================
+
+Start in the extracted rag-faq-project/ directory. The current report is the
+separate WebFAQ-Final-Report-EN-UIT.pdf. This package keeps the original
+experiment code and log files, the measured full-corpus and HTTP follow-ups,
+and the corrected HTTP, cached-query sweep, and context checks. No corpus downloads,
+prebuilt indexes, or model weights are included.
+
+1. Inspect and verify the saved evidence
+----------------------------------------
+Use Python 3.12, preferably in a virtual environment on Linux or WSL 2.
+Install NumPy if needed (the historical audit was pinned to 2.3.5):
+
+    python -m pip install numpy==2.3.5
+    python verify_evidence.py --out reproduced/audit
+    python verify_followup.py
+    python capacity.py --out reproduced/audit/capacity.json
+
+Once NumPy is installed, these commands need no network, model, or rebuilt
+index. Use a fresh audit output path if rerunning. The full-corpus check
+recalculates Hit@3, nDCG@10, latency percentiles, paired Hit@3 intervals, and
+the HTTP summaries, ordered API IDs, and the cached-query sweep. It also checks that the query and document identifiers
+match the packaged evidence.
+
+Expected full-corpus outputs, 1,000 fixed Vietnamese WebFAQ queries:
+- BM25: Hit@3 68.0%, nDCG@10 0.6601, retrieval p95 6.451 ms.
+- Dense Flat: Hit@3 82.0%, nDCG@10 0.8035, retrieval p95 51.750 ms.
+- HNSW-128: Hit@3 77.8%, nDCG@10 0.7614, retrieval p95 22.675 ms.
+The historical 50,000-document Dense Flat run reached 87.7% Hit@3.
+
+2. Rebuild the corpus and run retrieval
+--------------------------------------
+The original environment notes, pinned corpus download, three controlled
+sizes, CPU dependency setup, and optional Ollama commands are in START-HERE.md.
+Follow its installation and data generation steps first. The original
+README.md describes the historical phase. Use followup/README.txt for all
+three measured 123,972-document configurations and the local HTTP test.
+Analytical WSL2 projections are kept in runs/audit/capacity.json; use
+followup/full/ for measured results on the separate CPU host.
+
+3. Run or inspect one demo without Qwen
+-------------------------------------
+followup/smoke/full-bm25-52189.json contains a fresh full-index retrieval and
+assembled prompt. Its three IDs are 13270, 90289, and 115724. ID 13270 is
+the judged relevant result. The original 50,000-document demo is documented
+in START-HERE.md and deliberately uses a different candidate pool.
+
+After rebuilding the full-corpus BM25 index under reproduced/full/bm25:
+
+    q="$(python -c 'import json; print(next(r["text"] for r in map(json.loads, open("followup/full/queries.jsonl", encoding="utf-8")) if r["id"] == "52189"))')"
+    python demo.py --docs reproduced/corpora/n123972/docs.jsonl \
+        --index reproduced/full/bm25 --question "$q" \
+        --trace reproduced/full/replayed-52189.json --context-only
+
+The script checks the corpus hash against the built index and forms the
+prompt from its source passages. For the original Qwen answer inspection,
+use the six saved traces under runs/final/demo/qwen-mLoN9XvF/. These model
+outputs and the retrieved source passages are historical experiment records.
+
+Directory map
+-------------
+data.py, bench.py, demo.py          Data preparation and executable pipeline
+runs/pilot, runs/final              Historical ranking and timing logs
+runs/supplemental                   BM25 scale extension and E5 thread sweep
+runs/audit                          Historical audits and capacity estimates
+followup/full, followup/http        Measured full-corpus and HTTP runs
+followup/smoke                       Fresh full-corpus context trace
+followup/search-sweep               Cached-query Flat and HNSW results
+verify_followup.py                   Offline verification of the follow-up

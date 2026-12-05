@@ -1,0 +1,63 @@
+{
+  "question": "Quy mô & diện tích chi tiết dự án như thế nào? Các loại diện tích dự án Artisan Park Thủ Dầu Một ?",
+  "retriever": "flat",
+  "retrieval_ms": 52.79658500148798,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "43991",
+      "score": 0.8683121800422668,
+      "text": "Tại dự án có các căn biệt thự, dinh thự diện tích từ 500m2 đến 1000m2.",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "11768",
+      "score": 0.8680899143218994,
+      "text": "Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "65337",
+      "score": 0.8667095899581909,
+      "text": "Các loại diện tích tại dự án gồm nhà phố: 5x20m, 6x20m; biệt thự song lập: 8x20m, 10x20m; biệt thự đơn lập: 12x20m.",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Tại dự án có các căn biệt thự, dinh thự diện tích từ 500m2 đến 1000m2.\n\n[2] Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha\n\n[3] Các loại diện tích tại dự án gồm nhà phố: 5x20m, 6x20m; biệt thự song lập: 8x20m, 10x20m; biệt thự đơn lập: 12x20m.\n\nCâu hỏi: Quy mô & diện tích chi tiết dự án như thế nào? Các loại diện tích dự án Artisan Park Thủ Dầu Một ?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": "Dựa trên các thông tin bạn cung cấp, có thể hiểu rằng:\n\n- Dự án có diện tích lớn hơn 11 ha.\n- Các loại diện tích tại dự án gồm:\n  - Nhà phố: 5x20m, 6x20m\n  - Biệt thự song lập: 8x20m, 10x20m\n  - Biệt thự đơn lập: 12x20m\n\nTuy nhiên, không có thông tin chi tiết về diện tích cụ thể cho từng loại biệt thự hoặc diện tích biệt thự song lập. Để có thông tin chi tiết hơn, bạn cần liên hệ trực tiếp với chủ đầu tư hoặc đơn vị phát triển dự án.",
+  "generation_ms": 2166.172880999511,
+  "context_tokens_reported_by_ollama": 239,
+  "query_id": "4909",
+  "retrieved_documents": [
+    {
+      "label": "[1]",
+      "doc_id": "43991",
+      "score": 0.8683121800422668,
+      "text": "Tại dự án có các căn biệt thự, dinh thự diện tích từ 500m2 đến 1000m2."
+    },
+    {
+      "label": "[2]",
+      "doc_id": "11768",
+      "score": 0.8680899143218994,
+      "text": "Quy mô dự án Thủ Thiêm Lakeview có diện tích hơn 11 ha"
+    },
+    {
+      "label": "[3]",
+      "doc_id": "65337",
+      "score": 0.8667095899581909,
+      "text": "Các loại diện tích tại dự án gồm nhà phố: 5x20m, 6x20m; biệt thự song lập: 8x20m, 10x20m; biệt thự đơn lập: 12x20m."
+    }
+  ]
+}

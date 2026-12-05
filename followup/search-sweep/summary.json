@@ -1,0 +1,134 @@
+{
+  "scope": "Search stage only with shared cached E5 query vectors",
+  "docs_sha256": "f14b92316677fe13779bb0213356db329697c52aeb4ccc7774d68aba52e1d3ea",
+  "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+  "queries": 1000,
+  "documents": 123972,
+  "warmup_queries": 20,
+  "threads": 8,
+  "passes": 3,
+  "condition_orders": [
+    [
+      "ef192",
+      "flat",
+      "ef128",
+      "ef384",
+      "ef512",
+      "ef256"
+    ],
+    [
+      "ef384",
+      "ef512",
+      "flat",
+      "ef192",
+      "ef128",
+      "ef256"
+    ],
+    [
+      "ef128",
+      "flat",
+      "ef192",
+      "ef512",
+      "ef256",
+      "ef384"
+    ]
+  ],
+  "cpu_logical_visible": 9,
+  "python": "3.12.16",
+  "packages": {
+    "faiss-cpu": "1.11.0",
+    "numpy": "2.5.5",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "3.4.1"
+  },
+  "encoder": {
+    "name": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "max_tokens": 512,
+    "normalized": true
+  },
+  "query_batch_size": 16,
+  "query_vectors_sha256": "0288ee83826744223ed6c4f2f1dfb7dd5e5408e8a955107d2a20aa1a66072ad3",
+  "hnsw": {
+    "m": 16,
+    "ef_construction": 80
+  },
+  "indexes": {
+    "flat": {
+      "index_bytes": 190421037,
+      "sha256": "b96bb4b0292f4ba26bf96af6859bf97d3344c0f32904a711a662dbcadfe68e1b"
+    },
+    "hnsw": {
+      "index_bytes": 208316458,
+      "sha256": "7fce980a1c09efc8e48b75c4bbaffc3edc2c8d3e037064bc25af7da995e4e03f"
+    }
+  },
+  "settings": {
+    "flat": {
+      "ef_search": null,
+      "hit3": 0.82,
+      "ndcg10": 0.8034764828164345,
+      "search_ms_p95": 12.838372000260279,
+      "per_pass_search_ms_p95": [
+        13.920467999923858,
+        12.08023500021227,
+        11.505574000238994
+      ]
+    },
+    "ef128": {
+      "ef_search": 128,
+      "hit3": 0.778,
+      "ndcg10": 0.761044232529953,
+      "search_ms_p95": 0.5629670004054788,
+      "per_pass_search_ms_p95": [
+        0.5772639997303486,
+        0.5418870000539755,
+        0.5624870000247029
+      ]
+    },
+    "ef192": {
+      "ef_search": 192,
+      "hit3": 0.789,
+      "ndcg10": 0.7727983749068142,
+      "search_ms_p95": 0.8297259996652429,
+      "per_pass_search_ms_p95": [
+        0.8750739998504287,
+        0.7314220001717331,
+        0.8369649999622197
+      ]
+    },
+    "ef256": {
+      "ef_search": 256,
+      "hit3": 0.792,
+      "ndcg10": 0.7754735731674011,
+      "search_ms_p95": 0.9102670001084334,
+      "per_pass_search_ms_p95": [
+        0.9072240000023157,
+        0.8885309998731827,
+        0.9185840003738122
+      ]
+    },
+    "ef384": {
+      "ef_search": 384,
+      "hit3": 0.802,
+      "ndcg10": 0.7858231172397392,
+      "search_ms_p95": 1.296781999826635,
+      "per_pass_search_ms_p95": [
+        1.3236239997240773,
+        1.255969999874651,
+        1.3047100001131184
+      ]
+    },
+    "ef512": {
+      "ef_search": 512,
+      "hit3": 0.81,
+      "ndcg10": 0.7930730115775361,
+      "search_ms_p95": 1.6337150000254042,
+      "per_pass_search_ms_p95": [
+        1.6609240001344006,
+        1.5586419999635837,
+        1.6946910000115167
+      ]
+    }
+  }
+}

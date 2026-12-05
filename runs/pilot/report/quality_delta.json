@@ -1,0 +1,10 @@
+{
+  "flat_minus_bm25_ndcg10": 0.08512017898809379,
+  "paired_percentile_bootstrap_95_ci": [
+    0.021030991785715252,
+    0.1648798210119062
+  ],
+  "query_count": 30,
+  "bootstrap_draws": 2000,
+  "seed": 42
+}

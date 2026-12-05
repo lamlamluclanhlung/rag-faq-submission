@@ -1,0 +1,50 @@
+{
+  "method": "bm25",
+  "documents": 15000,
+  "queries": 1000,
+  "docs_sha256": "10fd6b1a6e1d36b272f68094f000e58591b7558c1a494cc1062652fb2669d0c6",
+  "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+  "threads": 2,
+  "batch_size_document_encoding": 16,
+  "repeats": 3,
+  "warmup_queries": 20,
+  "top_k": 10,
+  "python": "3.12.3",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_logical_visible": 12,
+  "system_ram_bytes": 8201015296,
+  "packages": {
+    "numpy": "2.5.5",
+    "bm25s": "0.2.14",
+    "faiss-cpu": "1.11.0",
+    "torch": "2.7.1+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.51.3"
+  },
+  "data_read_s": 0.05855980099931912,
+  "corpus_tokenize_s": 0.27680449099989346,
+  "index_build_s": 0.573323361999428,
+  "bm25": {
+    "method": "lucene",
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "NFC, lowercase, Unicode letters/digits, retain accents"
+  },
+  "index_bytes": 5892200,
+  "ready_rss_bytes": 159637504,
+  "build_peak_process_rss_kib": 165372,
+  "results": [
+    {
+      "ef_search": null,
+      "path": ".",
+      "ndcg10": 0.8157131502492048,
+      "hit3": 0.839,
+      "prepare_ms_p50": 0.00528150030731922,
+      "prepare_ms_p95": 0.010143000508833211,
+      "search_ms_p50": 0.15718000031483825,
+      "search_ms_p95": 0.5736680004702066,
+      "retrieval_ms_p50": 0.16270999958578614,
+      "retrieval_ms_p95": 0.5794259996036999
+    }
+  ]
+}

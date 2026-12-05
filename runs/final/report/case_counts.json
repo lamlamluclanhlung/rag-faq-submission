@@ -1,0 +1,6 @@
+{
+  "flat_only_hit_at_3": 160,
+  "both_miss_at_3": 94,
+  "both_hit_at_3": 717,
+  "bm25_only_hit_at_3": 29
+}

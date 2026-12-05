@@ -1,0 +1,63 @@
+{
+  "question": "Số điện thoại tổng đài của AhaMove là gì?",
+  "retriever": "flat",
+  "retrieval_ms": 36.745441999300965,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "93430",
+      "score": 0.8787566423416138,
+      "text": "Bạn hoặc các đối tác của AhaMove có thể liên hệ hotline 1900.5454.11 (phí 1000 đồng/ phút) và làm theo hướng dẫn để gặp được bộ phận chăm sóc đối tác của AhaMove.",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "27132",
+      "score": 0.841102123260498,
+      "text": "Đầu số 999 là tổng đài đăng ký dịch vụ, kiểm tra dịch vụ của nhà mạng MobiFone. Người dùng có thể gửi tin nhắn qua 999 để đăng ký các dịch vụ giá trị gia tăng, kiểm tra ưu đãi, xem các gói dịch vụ đã đăng ký hoặc hủy các dịch vụ đó.",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "13366",
+      "score": 0.8360714912414551,
+      "text": "Dạ ThanhTrungMoblie xin chào anh/chị ^^ - Dạ thường máy không sử dụng vẫn tuột pin anh ạ, máy qua đêm sẽ tuột tầm 8-10% anh nhé HỆ THỐNG SỬA CHỮA DI ĐỘNG THÀNH TRUNG MOBILE 1399 - 1401 đường 3 tháng 2, P.16, Quận 11, TP.HCM 535 Quang Trung, Quận Gò Vấp, TP.HCM 24 Trần Văn Kiểu, P. 10, Quận 6, TP HCM 212 Đinh Tiên Hoàng, P. ĐaKao, Q.1, TP HCM (Ngay Cầu Bông) Cám ơn anh/chị đã liên hệ ThanhTrungMobile. Anh/chị cần thêm thông tin vui lòng liên hệ Tổng đài: 0909.650.650 để được hỗ trợ tốt nhất ạ.",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Bạn hoặc các đối tác của AhaMove có thể liên hệ hotline 1900.5454.11 (phí 1000 đồng/ phút) và làm theo hướng dẫn để gặp được bộ phận chăm sóc đối tác của AhaMove.\n\n[2] Đầu số 999 là tổng đài đăng ký dịch vụ, kiểm tra dịch vụ của nhà mạng MobiFone. Người dùng có thể gửi tin nhắn qua 999 để đăng ký các dịch vụ giá trị gia tăng, kiểm tra ưu đãi, xem các gói dịch vụ đã đăng ký hoặc hủy các dịch vụ đó.\n\n[3] Dạ ThanhTrungMoblie xin chào anh/chị ^^ - Dạ thường máy không sử dụng vẫn tuột pin anh ạ, máy qua đêm sẽ tuột tầm 8-10% anh nhé HỆ THỐNG SỬA CHỮA DI ĐỘNG THÀNH TRUNG MOBILE 1399 - 1401 đường 3 tháng 2, P.16, Quận 11, TP.HCM 535 Quang Trung, Quận Gò Vấp, TP.HCM 24 Trần Văn Kiểu, P. 10, Quận 6, TP HCM 212 Đinh Tiên Hoàng, P. ĐaKao, Q.1, TP HCM (Ngay Cầu Bông) Cám ơn anh/chị đã liên hệ ThanhTrungMobile. Anh/chị cần thêm thông tin vui lòng liên hệ Tổng đài: 0909.650.650 để được hỗ trợ tốt nhất ạ.\n\nCâu hỏi: Số điện thoại tổng đài của AhaMove là gì?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": "[1]",
+  "generation_ms": 1385.5851979988074,
+  "context_tokens_reported_by_ollama": 475,
+  "query_id": "32868",
+  "retrieved_documents": [
+    {
+      "label": "[1]",
+      "doc_id": "93430",
+      "score": 0.8787566423416138,
+      "text": "Bạn hoặc các đối tác của AhaMove có thể liên hệ hotline 1900.5454.11 (phí 1000 đồng/ phút) và làm theo hướng dẫn để gặp được bộ phận chăm sóc đối tác của AhaMove."
+    },
+    {
+      "label": "[2]",
+      "doc_id": "27132",
+      "score": 0.841102123260498,
+      "text": "Đầu số 999 là tổng đài đăng ký dịch vụ, kiểm tra dịch vụ của nhà mạng MobiFone. Người dùng có thể gửi tin nhắn qua 999 để đăng ký các dịch vụ giá trị gia tăng, kiểm tra ưu đãi, xem các gói dịch vụ đã đăng ký hoặc hủy các dịch vụ đó."
+    },
+    {
+      "label": "[3]",
+      "doc_id": "13366",
+      "score": 0.8360714912414551,
+      "text": "Dạ ThanhTrungMoblie xin chào anh/chị ^^ - Dạ thường máy không sử dụng vẫn tuột pin anh ạ, máy qua đêm sẽ tuột tầm 8-10% anh nhé HỆ THỐNG SỬA CHỮA DI ĐỘNG THÀNH TRUNG MOBILE 1399 - 1401 đường 3 tháng 2, P.16, Quận 11, TP.HCM 535 Quang Trung, Quận Gò Vấp, TP.HCM 24 Trần Văn Kiểu, P. 10, Quận 6, TP HCM 212 Đinh Tiên Hoàng, P. ĐaKao, Q.1, TP HCM (Ngay Cầu Bông) Cám ơn anh/chị đã liên hệ ThanhTrungMobile. Anh/chị cần thêm thông tin vui lòng liên hệ Tổng đài: 0909.650.650 để được hỗ trợ tốt nhất ạ."
+    }
+  ]
+}

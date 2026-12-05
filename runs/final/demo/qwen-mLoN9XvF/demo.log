@@ -1,0 +1,36 @@
+Running 52189 with bm25
+[1]
+Trace: runs/final/demo/qwen-mLoN9XvF/52189-bm25.json
+Running 52189 with flat
+[1]
+Trace: runs/final/demo/qwen-mLoN9XvF/52189-flat.json
+Running 32868 with bm25
+[1]
+Trace: runs/final/demo/qwen-mLoN9XvF/32868-bm25.json
+Running 32868 with flat
+[1]
+Trace: runs/final/demo/qwen-mLoN9XvF/32868-flat.json
+Running 4909 with bm25
+Dựa trên thông tin cung cấp, có thể phân tích như sau:
+
+1. Quy mô & diện tích chi tiết dự án:
+- Quy mô dự án: 1000 ha
+- Phân khu: Phoenix, River Park, The Grand Villas, The Valencia, The Stella, The Elite, The Suite
+
+2. Các loại diện tích dự án Artisan Park Thủ Dầu Một:
+- Không có thông tin cụ thể về loại diện tích Artisan Park Thủ Dầu Một.
+
+Tuy nhiên, dựa trên thông tin tổng quan về dự án River Central Park, có thể giả định rằng loại diện tích Artisan Park Thủ Dầu Một có thể tương tự như các loại diện tích khác trong dự án này, với các kích thước như 4×20, 5×20, 10×20... để phù hợp với quy mô 98.910 m² quy hoạch.
+Trace: runs/final/demo/qwen-mLoN9XvF/4909-bm25.json
+Running 4909 with flat
+Dựa trên các thông tin bạn cung cấp, có thể hiểu rằng:
+
+- Dự án có diện tích lớn hơn 11 ha.
+- Các loại diện tích tại dự án gồm:
+  - Nhà phố: 5x20m, 6x20m
+  - Biệt thự song lập: 8x20m, 10x20m
+  - Biệt thự đơn lập: 12x20m
+
+Tuy nhiên, không có thông tin chi tiết về diện tích cụ thể cho từng loại biệt thự hoặc diện tích biệt thự song lập. Để có thông tin chi tiết hơn, bạn cần liên hệ trực tiếp với chủ đầu tư hoặc đơn vị phát triển dự án.
+Trace: runs/final/demo/qwen-mLoN9XvF/4909-flat.json
+Trace directory: runs/final/demo/qwen-mLoN9XvF

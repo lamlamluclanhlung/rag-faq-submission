@@ -1,0 +1,96 @@
+{
+  "download_revision": "1abff20b9ea37abeec151bd8bcfa78c31a48f9fb",
+  "mode": "final",
+  "query_split": "test",
+  "seed": 42,
+  "eligible_query_count": 10000,
+  "sample_query_count": 1000,
+  "query_length_bins": {
+    "1": 596,
+    "0": 282,
+    "2": 102,
+    "3": 20
+  },
+  "eligible_query_length_bins": {
+    "1": 5955,
+    "0": 2813,
+    "2": 1025,
+    "3": 207
+  },
+  "distinct_gold_ids": 1000,
+  "invalid_positive_label_rows": 0,
+  "doc_length_bounds_whitespace_tokens": [
+    40,
+    100,
+    250
+  ],
+  "query_length_bounds_whitespace_tokens": [
+    8,
+    16,
+    30
+  ],
+  "usable_documents": 123972,
+  "empty_removed": 0,
+  "repeated_text_retained": 711,
+  "usable_corpus_length_bins": {
+    "1": 58387,
+    "0": 48511,
+    "3": 1960,
+    "2": 15114
+  },
+  "raw_files": [
+    {
+      "file": "corpus.jsonl",
+      "bytes": 76390471,
+      "sha256": "7a238901e9be5904bca06d1d0b9bb5e8763c63fe14fbbdf260644892618a5801"
+    },
+    {
+      "file": "queries-test.jsonl",
+      "bytes": 1299967,
+      "sha256": "9d3efc907330823adf344769fb58ae3f48a6fd4a319b2da8867ba19d6bb2be8b"
+    },
+    {
+      "file": "qrels-test.jsonl",
+      "bytes": 472088,
+      "sha256": "87cc69b5d8d7b6ff4d6cd9efc821c573ee4e9830b6d1538e93cd719be94b3cbb"
+    }
+  ],
+  "subsets": [
+    {
+      "size": 5000,
+      "folder": "n5000",
+      "length_bins": {
+        "0": 1962,
+        "1": 2350,
+        "3": 76,
+        "2": 612
+      },
+      "bytes_jsonl": 2016460,
+      "sha256": "254870cd52e0a6e9c11aa944c25356d7d103a5b16461bff9f07c60087472a41d"
+    },
+    {
+      "size": 15000,
+      "folder": "n15000",
+      "length_bins": {
+        "1": 7061,
+        "0": 5875,
+        "2": 1830,
+        "3": 234
+      },
+      "bytes_jsonl": 6039248,
+      "sha256": "10fd6b1a6e1d36b272f68094f000e58591b7558c1a494cc1062652fb2669d0c6"
+    },
+    {
+      "size": 50000,
+      "folder": "n50000",
+      "length_bins": {
+        "2": 6097,
+        "1": 23545,
+        "0": 19569,
+        "3": 789
+      },
+      "bytes_jsonl": 20168851,
+      "sha256": "527a78c763da6d0900d4b790b5e73f9787abca30288115c95f7e7ecb6d01a02d"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+﻿group,query_id,question,gold_ids,bm25_top3,flat_top3,manual_observation
+both_hit_at_3,12757,Mục tiêu phát triển của Cakhia TV,93395,93395 39839 27888,93395 90347 52430,
+both_hit_at_3,45075,Sự khác biệt giữa Canon R7 và Canon R,34727,34727 14947 79620,34727 24067 46075,
+both_hit_at_3,63305,Phòng karaoke hiện đại sử dụng hệ thống ánh sáng như thế nào?,42373,42373 68059 5704,42373 45908 94674,
+both_hit_at_3,82745,Có thể gửi hàng đi nước nào?,52695,52695 70920 87373,52695 70920 54335,
+flat_only_hit_at_3,17166,Tôi cần phải chuẩn bị những gì trước khi sử dụng dịch vụ này?,123283,111442 102797 29983,65127 123283 114233,
+flat_only_hit_at_3,89849,Thời tiết Filiates như thế nào trong những ngày nghỉ của tôi?,19373,33334 27980 57656,19373 62305 94877,

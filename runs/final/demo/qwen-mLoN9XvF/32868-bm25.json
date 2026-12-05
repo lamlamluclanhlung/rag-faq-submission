@@ -1,0 +1,63 @@
+{
+  "question": "Số điện thoại tổng đài của AhaMove là gì?",
+  "retriever": "bm25",
+  "retrieval_ms": 3.8976149990048725,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "30234",
+      "score": 11.084189414978027,
+      "text": "Số điện thoại tổng đài H5 CityCredit hiện nay là: 0359676010",
+      "was_clipped": false
+    },
+    {
+      "label": "[2]",
+      "doc_id": "96181",
+      "score": 10.690518379211426,
+      "text": "VTVCab Hà Nội hỗ trợ khách hàng qua 2 số điện thoại tổng đài: - Tổng đài tư vấn & đăng ký: 0888001515 - Tổng đài hỗ trợ kỹ thuật: 19001515",
+      "was_clipped": false
+    },
+    {
+      "label": "[3]",
+      "doc_id": "43084",
+      "score": 10.147964477539062,
+      "text": "Số điện thoại tổng đài của HD Saison là: 1900 55 88 54. Mọi thắc mắc các bạn có thể gọi đến số này để được giải đáp chi tiết.",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Số điện thoại tổng đài H5 CityCredit hiện nay là: 0359676010\n\n[2] VTVCab Hà Nội hỗ trợ khách hàng qua 2 số điện thoại tổng đài: - Tổng đài tư vấn & đăng ký: 0888001515 - Tổng đài hỗ trợ kỹ thuật: 19001515\n\n[3] Số điện thoại tổng đài của HD Saison là: 1900 55 88 54. Mọi thắc mắc các bạn có thể gọi đến số này để được giải đáp chi tiết.\n\nCâu hỏi: Số điện thoại tổng đài của AhaMove là gì?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": "[1]",
+  "generation_ms": 423.64885000097274,
+  "context_tokens_reported_by_ollama": 249,
+  "query_id": "32868",
+  "retrieved_documents": [
+    {
+      "label": "[1]",
+      "doc_id": "30234",
+      "score": 11.084189414978027,
+      "text": "Số điện thoại tổng đài H5 CityCredit hiện nay là: 0359676010"
+    },
+    {
+      "label": "[2]",
+      "doc_id": "96181",
+      "score": 10.690518379211426,
+      "text": "VTVCab Hà Nội hỗ trợ khách hàng qua 2 số điện thoại tổng đài: - Tổng đài tư vấn & đăng ký: 0888001515 - Tổng đài hỗ trợ kỹ thuật: 19001515"
+    },
+    {
+      "label": "[3]",
+      "doc_id": "43084",
+      "score": 10.147964477539062,
+      "text": "Số điện thoại tổng đài của HD Saison là: 1900 55 88 54. Mọi thắc mắc các bạn có thể gọi đến số này để được giải đáp chi tiết."
+    }
+  ]
+}

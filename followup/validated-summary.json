@@ -1,0 +1,111 @@
+{
+  "load": {
+    "method": "BM25S Lucene with the full-corpus saved index",
+    "scope": "One process, closed-loop load and loopback HTTP, 20 warm-ups. Request latency includes tokenization, ranking, document ID mapping, and HTTP serialization; excludes generation.",
+    "docs_sha256": "f14b92316677fe13779bb0213356db329697c52aeb4ccc7774d68aba52e1d3ea",
+    "queries_sha256": "5bd0fcf255f4ae48f7c43ecb8c5249b62b1dfe4627f1798c189755ce2c90d291",
+    "rankings_sha256": "67957c4a87d2cf3f7b13d8a19802e5f585c09a22517a3ca086295fbbab4f9f78",
+    "result_schema": {
+      "doc_id": "WebFAQ document identifier",
+      "score": "BM25 score"
+    },
+    "python": "3.12.16",
+    "bm25s": "0.2.14",
+    "runs": [
+      {
+        "clients": 1,
+        "requests": 1000,
+        "elapsed_s": 1.8748124399999142,
+        "p50": 1.2679865000109203,
+        "p95": 7.0804670001507475,
+        "rps": 533.3866890706389,
+        "errors": 0,
+        "ranking_mismatches": 0
+      },
+      {
+        "clients": 4,
+        "requests": 1000,
+        "elapsed_s": 1.7737982410001223,
+        "p50": 6.326682500116476,
+        "p95": 13.588799999979528,
+        "rps": 563.7619752267705,
+        "errors": 0,
+        "ranking_mismatches": 0
+      },
+      {
+        "clients": 8,
+        "requests": 1000,
+        "elapsed_s": 1.8677281100001437,
+        "p50": 12.234863499998028,
+        "p95": 24.103346000174497,
+        "rps": 535.4098354283071,
+        "errors": 0,
+        "ranking_mismatches": 0
+      }
+    ]
+  },
+  "full": {
+    "bm25": {
+      "ndcg": 0.6601197805789281,
+      "hit": 0.68,
+      "search": 6.403894999948534,
+      "retrieval": 6.450697999980548,
+      "prepare": 0.012581999953908962,
+      "peak": 934.74609375,
+      "index": 44.709404945373535,
+      "build": 6.967382757999985,
+      "encode": null
+    },
+    "flat": {
+      "ndcg": 0.8034764828164345,
+      "hit": 0.82,
+      "search": 19.46216500027731,
+      "retrieval": 51.74951600019995,
+      "prepare": 34.05160700003762,
+      "peak": 1968.97265625,
+      "index": 181.59965229034424,
+      "build": 0.6575587060001453,
+      "encode": 1745.5844896510002
+    },
+    "hnsw": {
+      "ndcg": 0.7614133027763815,
+      "hit": 0.778,
+      "search": 0.9396280001965351,
+      "retrieval": 22.67531500001496,
+      "prepare": 22.03561999976955,
+      "peak": 1260.67578125,
+      "index": 198.6660556793213,
+      "build": 6.073909099000048,
+      "encode": null
+    },
+    "dense_minus_bm25": {
+      "ndcg": [
+        0.1433567022375064,
+        0.12193668228351445,
+        0.1656115981235251
+      ],
+      "hit": [
+        14.0,
+        11.3,
+        16.7
+      ]
+    },
+    "hnsw_minus_dense": {
+      "ndcg": [
+        -0.04206318004005287,
+        -0.05421078885431951,
+        -0.029790682856401938
+      ],
+      "hit": [
+        -4.2,
+        -5.5,
+        -2.9
+      ]
+    },
+    "overlap": 0.9375,
+    "method_note": "Intel Xeon Platinum 8573C (nine visible logical CPUs, 9.7 GiB visible RAM, Python 3.12.16), eight configured threads, E5 batch 16, and the protocol on page 5. Both dense methods share the pinned E5 vectors. BM25 reproduced all saved full-corpus rankings.",
+    "comparison": "Dense Flat minus BM25 was +14.0 percentage points in Hit@3 (95% paired CI [+11.3, +16.7]). HNSW-128 changed nDCG@10 by \u22120.0421 versus Flat (95% paired CI [\u22120.0542, \u22120.0298]) and recovered 93.75% of Flat's top-ten neighbors. The observed search p95 changed by \u221295.2% and retrieval p95 by \u221256.2% versus Flat.",
+    "build_note": "Encoding the full corpus once took 29.1 min. Adding the cached vectors to the HNSW graph took 6.07 s. Its peak RSS covers the cached-vector build path.",
+    "conclusion": "At 123,972 documents on the follow-up host, Hit@3 was 82.0% for Dense Flat, 77.8% for HNSW-128, and 68.0% for BM25."
+  }
+}

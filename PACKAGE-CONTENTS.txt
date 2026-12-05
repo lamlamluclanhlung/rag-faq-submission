@@ -1,0 +1,27 @@
+RAG FAQ PROJECT — FINAL SUBMISSION
+
+Start with START-HERE.md for reproduction commands.
+
+Current report and follow-up
+- Use the separate final PDF for the current report.
+- START-HERE.txt explains the measured runs in followup/.
+
+Code
+- data.py: fetch, normalize, join and stratify WebFAQ records
+- bench.py: build indexes and benchmark retrieval
+- report.py: original tables, charts and query-difference analysis
+- demo.py: fresh retrieval, prompt construction and optional generation
+- replay_demo.py: offline trace replay and literal named-entity source check
+- verify_evidence.py: saved-run audit, paired bootstrap and rank fusion replay
+- capacity.py: measured-rate capacity and energy calculations
+
+Evidence
+- runs/pilot/: separate train-only pilot
+- runs/final/: original benchmark at shared sizes and HNSW comparison
+- runs/final/demo/qwen-mLoN9XvF/: six original Qwen traces and model version
+- runs/supplemental/: BM25 through 123,972 documents, 2-vs-8-thread E5 sweep,
+  fresh context and offline evidence checks
+- runs/audit/: verified paired results, rank fusion rankings and capacity estimates
+
+The included manifests, query files and document IDs identify the exact corpus
+ordering. Rebuild raw data, binary indexes and model caches using START-HERE.md.

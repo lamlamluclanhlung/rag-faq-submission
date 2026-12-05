@@ -1,0 +1,59 @@
+{
+  "status": "analytical_estimates",
+  "reference_doc_count": 50000,
+  "measured_encode_rates_docs_s": [
+    34.218514714550295,
+    33.420797543397434,
+    30.958095993207642
+  ],
+  "flat_bytes_per_vector": 1536,
+  "flat_header_bytes_observed": 45,
+  "full_scope_flat_search_p95_ms_linear_estimate": 15.585479662409561,
+  "hypothetical_60min_encode_doc_limit_at_50k_rate": 111449,
+  "hypothetical_10ms_search_doc_limit_linear_at_50k": 79543,
+  "hypothetical_2gib_flat_index_doc_limit": 1398101,
+  "scenarios": [
+    {
+      "documents": 123972,
+      "flat_index_mib": 181.59965229034424,
+      "flat_index_gib": 0.1773434104397893,
+      "hnsw_index_mib_scaled_from_50k": 198.66072715530396,
+      "encode_hours_at_50k_rate": 1.1123638441531496,
+      "encode_minutes_at_50k_rate": 66.74183064918897,
+      "encode_minutes_using_observed_rate_range": [
+        60.38251564207772,
+        66.74183064918897
+      ],
+      "incremental_energy_kwh_at_assumed_45w": 0.05005637298689173,
+      "illustrative_encode_energy_vnd_at_assumed_3000_per_kwh": 150.16911896067518
+    },
+    {
+      "documents": 1000000,
+      "flat_index_mib": 1464.8437929153442,
+      "flat_index_gib": 1.4305115165188909,
+      "hnsw_index_mib_scaled_from_50k": 1602.464485168457,
+      "encode_hours_at_50k_rate": 8.972702256583338,
+      "encode_minutes_at_50k_rate": 538.3621353950002,
+      "encode_minutes_using_observed_rate_range": [
+        487.065753896668,
+        538.3621353950002
+      ],
+      "incremental_energy_kwh_at_assumed_45w": 0.4037716015462502,
+      "illustrative_encode_energy_vnd_at_assumed_3000_per_kwh": 1211.3148046387505
+    },
+    {
+      "documents": 10000000,
+      "flat_index_mib": 14648.437542915344,
+      "flat_index_gib": 14.305114788003266,
+      "hnsw_index_mib_scaled_from_50k": 16024.64485168457,
+      "encode_hours_at_50k_rate": 89.72702256583337,
+      "encode_minutes_at_50k_rate": 5383.621353950002,
+      "encode_minutes_using_observed_rate_range": [
+        4870.6575389666805,
+        5383.621353950002
+      ],
+      "incremental_energy_kwh_at_assumed_45w": 4.037716015462501,
+      "illustrative_encode_energy_vnd_at_assumed_3000_per_kwh": 12113.148046387503
+    }
+  ]
+}

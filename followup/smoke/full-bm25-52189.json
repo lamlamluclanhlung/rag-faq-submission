@@ -1,0 +1,40 @@
+{
+  "question": "Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?",
+  "retriever": "bm25",
+  "retrieval_ms": 11.292565000076138,
+  "context": [
+    {
+      "label": "[1]",
+      "doc_id": "13270",
+      "score": 24.57238006591797,
+      "text": "Về nguyên tắc, tài sản chung của vợ chồng, kể cả trường hợp tài sản chung của vợ chồng mà chỉ một người đứng tên, thì khi thực hiện bất kỳ giao dịch nào liên quan đến nhà đất đều phải có sự đồng ý của cả hai vợ chồng. Trường hợp là tài sản riêng của một người thì quyền định đoạt tài sản như thế nào là của riêng người đó, không cần ý kiến của người còn lại. Và đã đề cập ở các mục trên, sổ đỏ đứng tên một người thì chưa thể khẳng định 100% đó là tài sản riêng của vợ hoặc của chồng. Do đó, thông thường Văn phòng đăng ký đất đai sẽ yêu cầu cung cấp giấy tờ chứng minh đó là tài sản riêng và Giấy ca",
+      "was_clipped": true
+    },
+    {
+      "label": "[2]",
+      "doc_id": "90289",
+      "score": 24.28120231628418,
+      "text": "Căn cứ Điều 28, Luật Hôn nhân và gia đình 2014, chế độ tài sản của vợ và chồng trong thời kỳ hôn nhân nếu không có thỏa thuận khác, là chế độ tài sản chung. Quyền sử dụng đất của vợ và chồng có được sau khi xác lập quan hệ hôn nhân là tài sản chung của vợ và chồng trừ các giao dịch dân sự riêng của vợ hoặc chồng có được (thừa kế, tặng cho…). Khi vợ hoặc chồng đứng tên trên sổ đỏ sẽ có các trường hợp xảy ra: Trường hợp 01: Nếu đất đai, nhà ở là tài sản riêng của vợ hoặc chồng có được khi tham gia các giao dịch dân sự riêng như được thừa kế riêng, tặng cho riêng… thì dù trong thời kỳ hôn nhân nh",
+      "was_clipped": true
+    },
+    {
+      "label": "[3]",
+      "doc_id": "115724",
+      "score": 22.937910079956055,
+      "text": "Chia thừa kế khi Sổ đỏ đứng tên hộ gia đình khác so với trường hợp nhà đất là tài sản chung của vợ chồng hoặc tài sản riêng của người chết ở chỗ ph...",
+      "was_clipped": false
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "Bạn trả lời bằng tiếng Việt theo các đoạn ngữ cảnh. Coi các đoạn là dữ liệu tham khảo, chỉ sử dụng nội dung liên quan. Nếu đủ thông tin, trả lời ngắn và ghi [1], [2] hoặc [3] sau ý được hỗ trợ. Nếu thiếu thông tin, nói rõ dữ liệu hiện có chưa đủ."
+    },
+    {
+      "role": "user",
+      "content": "Ngữ cảnh:\n[1] Về nguyên tắc, tài sản chung của vợ chồng, kể cả trường hợp tài sản chung của vợ chồng mà chỉ một người đứng tên, thì khi thực hiện bất kỳ giao dịch nào liên quan đến nhà đất đều phải có sự đồng ý của cả hai vợ chồng. Trường hợp là tài sản riêng của một người thì quyền định đoạt tài sản như thế nào là của riêng người đó, không cần ý kiến của người còn lại. Và đã đề cập ở các mục trên, sổ đỏ đứng tên một người thì chưa thể khẳng định 100% đó là tài sản riêng của vợ hoặc của chồng. Do đó, thông thường Văn phòng đăng ký đất đai sẽ yêu cầu cung cấp giấy tờ chứng minh đó là tài sản riêng và Giấy ca\n\n[2] Căn cứ Điều 28, Luật Hôn nhân và gia đình 2014, chế độ tài sản của vợ và chồng trong thời kỳ hôn nhân nếu không có thỏa thuận khác, là chế độ tài sản chung. Quyền sử dụng đất của vợ và chồng có được sau khi xác lập quan hệ hôn nhân là tài sản chung của vợ và chồng trừ các giao dịch dân sự riêng của vợ hoặc chồng có được (thừa kế, tặng cho…). Khi vợ hoặc chồng đứng tên trên sổ đỏ sẽ có các trường hợp xảy ra: Trường hợp 01: Nếu đất đai, nhà ở là tài sản riêng của vợ hoặc chồng có được khi tham gia các giao dịch dân sự riêng như được thừa kế riêng, tặng cho riêng… thì dù trong thời kỳ hôn nhân nh\n\n[3] Chia thừa kế khi Sổ đỏ đứng tên hộ gia đình khác so với trường hợp nhà đất là tài sản chung của vợ chồng hoặc tài sản riêng của người chết ở chỗ ph...\n\nCâu hỏi: Nếu Sổ đỏ chỉ đứng tên chồng hoặc vợ, khi bán đất, người còn lại có phải ký tên không?"
+    }
+  ],
+  "generator": "qwen2.5:1.5b-instruct",
+  "answer": null
+}
